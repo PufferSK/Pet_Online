@@ -1,0 +1,10 @@
+# This repository only contains public download documentation.
+# Game source, skin source assets, binaries and credentials belong elsewhere.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CHANGELOG.md
+!/release-notes/
+/release-notes/*
+!/release-notes/*.md
